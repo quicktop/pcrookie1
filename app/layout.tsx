@@ -14,13 +14,15 @@ const geistMono = Geist_Mono({
 });
 
 export async function generateMetadata(): Promise<Metadata> {
-  const origin = "https://pcrookie.net";
+  const origin = "https://pcrookie.tw";
 
   return {
     title: "A-Zheng｜阿正老師的數位教育實驗室",
     description: "A-Zheng（陳軒正／阿正老師）的個人形象網站，整理校園資訊治理、雲端教學、校務系統開發、免費軟體分享與 AI 工具實作經驗。",
     metadataBase: new URL(origin),
+    alternates: { canonical: "/" },
     openGraph: {
+      url: origin,
       title: "A-Zheng｜阿正老師的數位教育實驗室",
       description: "把資訊技術，做成學校每天都用得上的力量。",
       type: "website",
